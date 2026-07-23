@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Yan Gao
 
-<!--
-**yangao780/yangao780** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a graduate student at **Northeastern University**.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Multi-Agent Systems
+- Human-in-the-Loop Systems
+- Reinforcement Learning
+- Trustworthy Artificial Intelligence
+
+## Contact
+
+Email: gaoyan@mails.neu.edu.cn
